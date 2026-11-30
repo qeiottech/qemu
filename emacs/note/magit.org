@@ -1,14 +1,15 @@
-| command        | hotkey                    |
+* key
+| command         | key | comment                                                   |
+|-----------------+-----+-----------------------------------------------------------|
+| magit-commit    | c   | create a new commit or replace an existing commit.        |
+| magit-dispatch  | ?   | invoke a magit command from a list of available commands. |
+| magit-gitignore | i   | instruct git to ignore a file or pattern.                 |
+| magit-stage     | s   | add the change at point to the staging area.              |
+|                 |     |                                                           |
+
+* keys
+| command        | keys                      |
 |----------------+---------------------------|
 | magit-dispatch | ?, h, C-c C-c and C-x M-g |
-|                |                           |
+| magit-stage    | <2> and s.                |
 
-* buffer: status
-| command | key |
-|---------+-----|
-| commit  | c   |
-| fetch   | f   |
-| merge   | m   |
-| pull    | F   |
-| push    | P   |
-| run     | !   |

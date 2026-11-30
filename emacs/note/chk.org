@@ -49,6 +49,8 @@
 | repeat                               | C-x z   |                           |
 | save-buffer                          | C-x C-s |                           |
 | save-buffers-kill-terminal           | C-x C-c |                           |
+| scroll-down-command                  | M-v     |                           |
+| scroll-up-command                    | C-v     |                           |
 | set-mark-command                     | C-SPC   |                           |
 | shrink-window-horizontally           | C-x {   |                           |
 | shrink-window-if-larger-than-buffer  | C-x -   |                           |

@@ -1,0 +1,19 @@
+* key
+
+| command                    | key   | comment                                                                          |
+|----------------------------+-------+----------------------------------------------------------------------------------|
+| compilation-next-error     | M-n   | move point to the next error in the compilation buffer.                          |
+| compilation-previous-error | M-p   | move point to the previous error in th compilation buffer.                       |
+| next-error                 | M-g n | visit next 'next-error' message and correspondig source code.                    |
+| next-error-no-select       | n     | move point to the next error in the 'next-error' buffer and highlight match.     |
+| previous-error             | M-g p | visit previous 'next-error' message and corresponding source code.               |
+| previous-error-no-select   | p     | move point to the previous error in the 'next-error' buffer and highlight match. |
+| recompile                  | g     | Re-compile the program including the current buffer.                             |
+|                            | C-u g | If the optional argument ‘edit-command’ is non-nil, the command can be edited.   |
+|                            |       |                                                                                  |
+
+* keys
+
+| command                | key   |
+|------------------------+-------|
+| compilation-next-error | TAB   |
